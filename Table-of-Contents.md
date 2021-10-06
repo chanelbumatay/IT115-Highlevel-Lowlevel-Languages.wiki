@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Home Page](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-5)
+1. [Home Page](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki)
 2. [Page 1 High-Level Language Python](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-1) - By: Sergei Mikerin
 3. [Page 2 High-Level Language PHP](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-2) - By: Chanel Bumatay
 4. [Page 3 High-Level Language JavaScript](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-3) - By: Keise Warsame
