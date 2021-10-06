@@ -8,3 +8,8 @@
 6. [Page 5 Low-Level Language Assembly](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-5) - By: Katie Nicanor
 7. [Contact information](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Table-of-Contents)
 8. [References & Resources](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/References-&-Resources)
+
+
+[Table of Contents](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Table-of-Contents)
+
+[Contact Us](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Contact-Information)
