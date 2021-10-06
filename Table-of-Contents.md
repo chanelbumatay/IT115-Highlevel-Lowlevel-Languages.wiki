@@ -1,8 +1,8 @@
 1. [Home Page](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-5)
-2. [page 1](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-1)
-3. [page 2](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-2)
-4. [page 3](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-3)
-5. [page 4](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-4) 
-6. [page 5](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-5)
+2. [Page 1 High-Language Python](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-1) - By: Sergei Mikerin
+3. [Page 2 High-Language PHP](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-2) - By: Chanel Bumatay
+4. [Page 3 High-Language JavaScript](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-3) - By: Keise Warsame
+5. [Page 4 Low-Level Language Binary](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-4) - By: Alamin Mohammed 
+6. [Page 5 Low-Level Language Assembly](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Page-5) - By: Katie Nicanor
 7. [Contact information](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Table-of-Contents)
 8. [References & Resources](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/References-&-Resources)
