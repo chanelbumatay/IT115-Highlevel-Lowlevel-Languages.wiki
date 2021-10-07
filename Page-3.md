@@ -1,4 +1,4 @@
-# High-Level Language: JavaScript
+# High-Level Language: Java
 
 Content goes here
 
