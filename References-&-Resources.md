@@ -10,7 +10,7 @@
 * resource 1 link
 * resource 2 link
 
-## Page 3 High-Level Language: Python 
+## Page 3 High-Level Language: Java 
 
 * resource 1 link
 * resource 2 link
