@@ -2,6 +2,9 @@
 
 ### Below is a brief summary of High-level and Low-level code languages
 
+![](https://i.stack.imgur.com/POnAZ.png)
+
+
 When you hear high-level and low-level languages in the world of code, you may think it has something to do with how difficult a programming language can be. You’re not wrong…but you’re not necessarily correct either. They are completely different, in regards to how they operate. 
 
 Low-level languages are first and second-generation languages. They tend to be more machine-oriented. Such as binary code or assembly language. It’s the basic instructions recognized by computers and their hardware. 
