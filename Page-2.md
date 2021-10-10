@@ -29,6 +29,8 @@ What was Lerdorf thinking when he created PHP? He wanted everyone to be able to 
 
 
 
+***
+
 
 
 [Home](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki)
