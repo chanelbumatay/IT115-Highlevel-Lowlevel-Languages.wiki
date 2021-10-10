@@ -1,5 +1,10 @@
 # References and Resources
 
+## Home Page 
+
+* resource 1 link
+* resource 2 link
+
 ## Page 1 High-Level Language: Python 
 
 * resource 1 link
