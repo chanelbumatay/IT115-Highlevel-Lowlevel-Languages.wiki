@@ -12,8 +12,10 @@
 
 ## Page 2 High-Level Language: PHP 
 
-* resource 1 link
-* resource 2 link
+* https://www.azquotes.com/author/47278-Rasmus_Lerdorf
+* https://en.wikipedia.org/wiki/PHP#Early_history
+* https://www.youtube.com/watch?v=wCZ5TJCBWMg
+
 
 ## Page 3 High-Level Language: Java 
 
