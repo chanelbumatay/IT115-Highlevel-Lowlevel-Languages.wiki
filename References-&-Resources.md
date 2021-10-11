@@ -35,7 +35,7 @@
 
 * https://www.youtube.com/watch?v=wA2oMRmbrfo
 * https://www.tutorialspoint.com/assembly_programming/assembly_basic_syntax.htm
-* Birth of High-Level Languages - Know the Codeknowthecode.io › Labs › Evolution of Computing
+* https://knowthecode.io/labs/evolution-of-computing/episode-3
 * Assembly Language - Website Developerseattlewebsitedevelopers.medium.com › assembly-languag…
 * https://www.youtube.com/watch?v=RU1u-js7db8 
 
