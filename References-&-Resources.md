@@ -26,8 +26,10 @@
 
 ## Page 4 Low-Level Language: Binary
 
-* resource 1 link
-* resource 2 link
+* https://www.computerhope.com/jargon/t/transist.htm
+* https://study.com/academy/lesson/binary-language-of-computers-definition-lesson-quiz.html
+* https://www.livescience.com/41985-binary-math-invented-before-leibniz.html
+
 
 ## Page 5 Low-Level Language: Assembly 
 
