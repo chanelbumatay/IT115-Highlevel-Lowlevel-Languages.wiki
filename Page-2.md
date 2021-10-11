@@ -1,5 +1,5 @@
 #  High-Level Language: PHP 
-#### By: Chanel Bumatay
+By: Chanel Bumatay
 
 ![](https://images.unsplash.com/photo-1599507593354-2b6d036eab4f?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1740&q=80)
 
