@@ -1,7 +1,5 @@
 # Low-Level Language: Assembly 
 
-Content goes here
-
 By: Katie Nicanor
 
 
