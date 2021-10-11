@@ -2,8 +2,8 @@
 
 ## Home Page 
 
-* resource 1 link
-* resource 2 link
+* https://isaaccomputerscience.org/topics/programming_languages?examBoard=ocr&stage=all
+* https://canvas.seattlecentral.edu/courses/2114750/pages/what-is-an-operating-system?module_item_id=58636206
 
 ## Page 1 High-Level Language: Python 
 
