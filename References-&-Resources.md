@@ -19,8 +19,10 @@
 
 ## Page 3 High-Level Language: Java 
 
-* resource 1 link
-* resource 2 link
+* https://www.ibm.com/cloud/learn/java-explained
+* https://compscicentral.com/how-does-java-work/
+* https://blog.eduonix.com/java-programming-2/history-java/
+* https://www.brainyquote.com/authors/james-gosling-quotes
 
 ## Page 4 Low-Level Language: Binary
 
