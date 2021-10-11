@@ -1,4 +1,6 @@
 # High-Level Language: Java
+##### _By: Keise Warsame_
+
 
 Java is one of the more known high-level languages, having more than three billion devices running it. Java is an object-oriented programming language that is robust, high level, and secure. It can deal with errors during execution. How Java works is by compiling the source code into bytecode. Then, the bytecode can be compiled into machine code, with the [Java Virtual Machine](https://en.wikipedia.org/wiki/Java_virtual_machine) (JVM). Java's bytecode can run on any device with the JVM, which is why Java is known as a "write once, run anywhere language." Java offers several features that are easy and simple to understand because it's based on the syntax of C++, which is another high-level programming language.
 
@@ -11,9 +13,10 @@ Java is the most commonly used object-oriented programming language and software
 ![](https://static.skillshare.com/uploads/parentClasses/9ca45705fcaccee6e67ca0c00795dd6f/f4660ef4)
 
 
-By: Keise Warsame
 
 
+
+#
 [Home](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki)
 
 [Table of Contents](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Table-of-Contents)
