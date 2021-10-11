@@ -44,7 +44,9 @@ High-level languages are written in a compiler, which then translates your code 
 <br/>
 
 Assembly language was the start to high-level languages which have allowed us to progress more efficiently. Assembly code can make programmers appreciate the high-level languages efficiency and understand programming even better. It's a good language to learn depending on what kind of job you are doing or if you're using C++. 
+<br/>
 
+To start learning Assembly click here -> https://www.tutorialspoint.com/assembly_programming/assembly_basic_syntax.htm 
 
 
 
