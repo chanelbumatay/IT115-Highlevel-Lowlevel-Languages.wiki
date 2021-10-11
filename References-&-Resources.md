@@ -36,7 +36,7 @@
 * https://www.youtube.com/watch?v=wA2oMRmbrfo
 * https://www.tutorialspoint.com/assembly_programming/assembly_basic_syntax.htm
 * https://knowthecode.io/labs/evolution-of-computing/episode-3
-* Assembly Language - Website Developerseattlewebsitedevelopers.medium.com › assembly-languag…
+* https://seattlewebsitedevelopers.medium.com/assembly-language-38e4b0edca0d
 * https://www.youtube.com/watch?v=RU1u-js7db8 
 
 
