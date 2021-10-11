@@ -38,6 +38,8 @@ Whereas in a high-level language like Python it looks like this:
 ```
 print("Hello World")
 ```
+>"Assembly Languages have direct, one-to-one mapping to machine instructions. But, a single line of a high-level programming language might result in dozens of instructions being executed by the CPU"
+
 High-level languages are written in a compiler, which then translates your code into machine code. Compilers today are very efficient and are able to hide all the "under the hood" coding that we no longer have to worry about. It is easy to see why we gravitate more towards high-level languages. Assembly language is still beneficial today for jobs like cybersecurity. If a hacker can attack a computer in its simplest form it can cause a lot of damage. It can also be beneficial to see how assembly code is written to gain a better understanding of how a compiler works and how computers run "under the hood". 
 <br/>
 Assembly language was the start to high-level languages which have allowed us to progress more efficiently. Assembly code can make programmers appreciate the high-level languages efficiency and understand programming even better. It's a good language to learn depending on what kind of job you are doing or if you're using C++. 
