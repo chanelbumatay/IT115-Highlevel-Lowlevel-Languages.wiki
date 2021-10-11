@@ -33,7 +33,7 @@
 
 ## Page 5 Low-Level Language: Assembly 
 
-* Assembly language and machine code - Gary explains!www.youtube.com › watch
+* https://www.youtube.com/watch?v=wA2oMRmbrfo
 * https://www.tutorialspoint.com/assembly_programming/assembly_basic_syntax.htm
 * Birth of High-Level Languages - Know the Codeknowthecode.io › Labs › Evolution of Computing
 * Assembly Language - Website Developerseattlewebsitedevelopers.medium.com › assembly-languag…
