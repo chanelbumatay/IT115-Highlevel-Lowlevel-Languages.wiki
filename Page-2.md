@@ -25,7 +25,6 @@ What was Lerdorf thinking when he created PHP? He wanted everyone to be able to 
 
 
 
-***
 
 
 
