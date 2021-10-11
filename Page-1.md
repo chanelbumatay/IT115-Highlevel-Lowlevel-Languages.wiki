@@ -1,5 +1,7 @@
 # High-Level Language: Python 
 
+By: Sergei Mikerin
+
 
 The python programming language is a versatile option to get into coding. While it's considered relatively easy to learn, With the understanding of the language you can get into the field of video games, web development,AI,machine learning,operating systems and so much more. In this article you will achieve an understanding of why the python programming language is considered the "snake with many heads".
 
@@ -11,7 +13,6 @@ Drop box , a major closed source cloud service, has made an efficient API coding
 You can thank Python for growing "Spotify" for what it is today. The major streaming company uses Python for its back-end services and data analysis to better recommend songs for customers to find new music. Even in video game development, python is used far and wide. Some popular titles built off of python are "vega strike'' and disney's toontown online, because of its user-friendly language for coding. 
 
 In conclusion, The options you have using Python are far and wide. From back end work, data analytics, cloud architect, social media, machine learning, AI(Artificial Intelligence) to even ethical hacker/penetration testing. At the end of the day, in whichever field you choose to work in, more than likely you'll run across Python being used all throughout in the tech industry as a standard for many fields of work. With Python's ease of use,reliability and Guido's passion to keep improving the language, you can see why it's considered worldwide "the snake with many heads". 
-By: Sergei Mikerin
 
 
 [Home](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki)
