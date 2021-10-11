@@ -14,7 +14,6 @@ You can thank Python for growing "Spotify" for what it is today. The major strea
 
 In conclusion, The options you have using Python are far and wide. From back end work, data analytics, cloud architect, social media, machine learning, AI(Artificial Intelligence) to even ethical hacker/penetration testing. At the end of the day, in whichever field you choose to work in, more than likely you'll run across Python being used all throughout in the tech industry as a standard for many fields of work. With Python's ease of use,reliability and Guido's passion to keep improving the language, you can see why it's considered worldwide "the snake with many heads". 
 
-#
 
 [Home](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki)
 
