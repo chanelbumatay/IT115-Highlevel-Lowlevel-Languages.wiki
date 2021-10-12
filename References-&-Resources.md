@@ -7,8 +7,11 @@
 
 ## Page 1 High-Level Language: Python 
 
-* resource 1 link
-* resource 2 link
+
+* https://www.geeksforgeeks.org/history-of-python/
+* https://pythoninstitute.org/what-is-python/
+* https://www.analyticssteps.com/blogs/list-best-programming-languages-game-development
+* https://www.coursera.org/articles/what-is-python-used-for-a-beginners-guide-to-using-python
 
 ## Page 2 High-Level Language: PHP 
 
