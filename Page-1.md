@@ -1,5 +1,7 @@
 # High-Level Language: Python 
 
+ ![<img src="https://www.dailymoss.com/wp-content/uploads/2021/03/learn-the-most-popular-coding-language-with-this-online-python-course-60554e35242fa.jpg"width="100" height="100">](https://www.dailymoss.com/wp-content/uploads/2021/03/learn-the-most-popular-coding-language-with-this-online-python-course-60554e35242fa.jpg)
+
 By: Sergei Mikerin
 
 
@@ -12,10 +14,7 @@ What makes Python programming language so versatile in the tech industry is the 
 Dropbox, a major closed source cloud service, has made an efficient API coding in python that allows it to better show what engineers are thinking, thus making a smoother workflow.
 You can thank Python for growing "Spotify" for what it is today. The major streaming company uses Python for its back-end services and data analysis to better recommend songs for customers to find new music. Even in video game development, python is used far and wide. Some popular titles built off of python are "vega strike'' and Disney's Toontown Online, because of its user-friendly language for coding. 
 
-In conclusion, The options you have using Python are far and wide. From back-end work, data analytics, cloud architect, social media, machine learning, AI(Artificial Intelligence) to even ethical hacker/penetration testing. At the end of the day, in whichever field you choose to work in, more than likely you'll run across Python being used all throughout in the tech industry as a standard for many fields of work. With Python's ease of use, reliability, and Guido's passion to keep improving the language, you can see why it's considered worldwide "the snake with many heads". 
-
-
-[Home](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki)
+In conclusion, The options you have using Python are far and wide. From back-end work, data analytics, cloud architect, social media, machine learning, AI(Artificial Intelligence) to even ethical hacker/penetration testing. At the end of the day, in whichever field you choose to work in, more than likely you'll run across Python being used all throughout in the tech industry as a standard for many fields of work. With Python's ease of use, reliability, and Guido's passion to keep improving the language, you can see why it's considered worldwide "the snake with many heads".       
 
 [Table of Contents](https://github.com/chanelbumatay/IT115-Highlevel-Lowlevel-Languages/wiki/Table-of-Contents)
 
