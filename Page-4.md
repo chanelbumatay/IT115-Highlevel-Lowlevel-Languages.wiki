@@ -1,5 +1,5 @@
            
-            ![](https://www.computerhope.com/jargon/b/binary.jpg)
+ ![](https://www.computerhope.com/jargon/b/binary.jpg)
 
 
 
