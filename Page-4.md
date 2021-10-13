@@ -1,9 +1,10 @@
            
- ![](https://www.computerhope.com/jargon/b/binary.jpg)
-
-
-
 # Low-Level Language: Binary
+
+
+![](https://www.computerhope.com/jargon/b/binary.jpg)
+
+
 
 By: Alamin Mohammed
 
