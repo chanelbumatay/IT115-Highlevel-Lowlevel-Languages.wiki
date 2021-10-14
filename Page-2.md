@@ -8,7 +8,10 @@ By: Chanel Bumatay
 
 
 
-PHP stands for Hypertext Pre-processor but was formally known as, Personal Home Page tools. PHP is a server-side scripting high-language code. PHP is used now by 79% of websites to create dynamic content. What is dynamic content? It’s basically any content you may need to update within a website. PHP can easily integrate with many web servers on all operating systems. PHP can be used to control user access, creating the ideal style for web development with its versatile language. PHP can collect, add, delete, modify and encrypt data. 
+
+PHP stands for Hypertext Pre-processor but was formally known as, Personal Home Page tools. PHP is a server-side scripting high-language code. PHP is used now by 79% of websites to create dynamic content. What is dynamic content? It’s basically any content you may need to update within a website. PHP can easily integrate with many web servers on all operating systems. PHP can be used to control user access, creating the ideal style for web development with its versatile language. PHP can collect, add, delete, modify, and encrypt data. 
+
+PHP code is executed on the server and retuned to the browser as plain HTML. The PHP files usually contain text such as, HTML, CSS, Javascript and of course PHP code. All files constraint the extension “.php.”  
 
 The creator of PHP is Rasmus Lerdorf, a Danish-Canadian who was raised in the isolated northern part of Greenland. In the 1980s Lerdorf starting hacking on computers. He’s been through the whole evolution of technology and the world of programming. It wasn’t till 1994 when Lerdorf created PHP. The early non-release version _(A.K.A Personal Home Page tools_) was originally created to maintain his personal homepage. His initial intention was to create a [CGI](https://en.wikipedia.org/wiki/Common_Gateway_Interface#:~:text=In%20computing%2C%20Common%20Gateway%20Interface,they%20may%20include%20compiled%20programs.) (_Common Gateway Interface_) to check and see how many views his resume had received. Version one was a webpage basic tool, it was never intended to be a programming language. 
 
@@ -18,11 +21,12 @@ Lerdorf created the [CGI](https://en.wikipedia.org/wiki/Common_Gateway_Interface
 
 It wasn’t till 1997 when Andi Gutmans and Zeen Suraski rewrote the language, changing the PHP acronyms to what is known now as, Hypertext Pre-processor. They publicly tested it on WordPress. Version three is when the basic tool was turned into an actual programming language and version four is when it was released in the early 2000s. PHP now loaded websites faster and was available on more servers. 
 
-What was Lerdorf thinking when he created PHP? He wanted everyone to be able to use PHP templates. So, he didn't make his tags case sensitive, and he focused on naming consistencies. Now PHP is one of the most popular scripted languages to suit the server-side of web development. Today most hosting providers utilize PHP for their client use. 
+What was Lerdorf thinking when he created PHP? He wanted everyone to be able to use PHP templates. So, he didn't make his tags case sensitive, and he focused on naming consistencies. Now PHP is one of the most popular scripted languages to suit the server-side of web development. Today most hosting providers utilize PHP for their client use. The best thing of all, is that PHP runs efficiently on the servers side and is easy to learn.  PHP is also free to download! 
+
+
+Download PHP here: [www.php.net ](www.php.net )
 
 >“I've never thought of PHP as more than a simple tool to solve problems.” - Rasmus Lerdorf
-
-
 
 
 
