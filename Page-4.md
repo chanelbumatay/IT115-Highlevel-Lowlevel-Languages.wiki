@@ -1,12 +1,12 @@
            
 # Low-Level Language: Binary
 
+By: Alamin Mohammed
 
 ![](https://www.computerhope.com/jargon/b/binary.jpg)
 
 
 
-By: Alamin Mohammed
 
 Binary language is a low-level computer language which is also sometimes called machine language. Binary simply means that there are only two possible values, these values are 0 and 1. All data that is in the computer system contains binary information. 
 <br/>
