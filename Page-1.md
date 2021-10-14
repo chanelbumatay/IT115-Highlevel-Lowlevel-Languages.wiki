@@ -1,8 +1,10 @@
 # High-Level Language: Python 
 
- ![<img src="https://www.dailymoss.com/wp-content/uploads/2021/03/learn-the-most-popular-coding-language-with-this-online-python-course-60554e35242fa.jpg"width="100" height="100">](https://www.dailymoss.com/wp-content/uploads/2021/03/learn-the-most-popular-coding-language-with-this-online-python-course-60554e35242fa.jpg)
 
 By: Sergei Mikerin
+
+ ![<img src="https://www.dailymoss.com/wp-content/uploads/2021/03/learn-the-most-popular-coding-language-with-this-online-python-course-60554e35242fa.jpg"width="100" height="100">](https://www.dailymoss.com/wp-content/uploads/2021/03/learn-the-most-popular-coding-language-with-this-online-python-course-60554e35242fa.jpg)
+
 
 
 The python programming language is a versatile option to get into coding. While it's considered relatively easy to learn, With the understanding of the language you can get into the field of video games, web development, AI, machine learning, operating systems and so much more. In this article, you will achieve an understanding of why the python programming language is considered the "snake with many heads".
