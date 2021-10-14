@@ -9,9 +9,9 @@ By: Chanel Bumatay
 
 
 
-PHP stands for Hypertext Pre-processor but was formally known as, Personal Home Page tools. PHP is a server-side scripting high-language code. PHP is used now by 79% of websites to create dynamic content. What is dynamic content? It’s basically any content you may need to update within a website. PHP can easily integrate with many web servers on all operating systems. PHP can be used to control user access, creating the ideal style for web development with its versatile language. PHP can collect, add, delete, modify, and encrypt data. 
+PHP stands for Hypertext Pre-processor but was formally known as, Personal Home Page tools. PHP is a server-side scripting high-language code. PHP is used now by 79% of websites to create dynamic content. What is dynamic content? It’s basically any content you may need to update within a website. PHP can easily integrate with many web servers on all operating systems. PHP can be used to control user access, creating the ideal style for web development with its versatile language. PHP can read, open, write, delete and close files on the server. PHP can collect, add, delete, modify, and encrypt data. 
 
-PHP code is executed on the server and retuned to the browser as plain HTML. The PHP files usually contain text such as HTML, CSS, Javascript, and of course PHP code. All files constraint the extension ".php." Fun Fact, Mark Zuckerberg used PHP when developing facebook back in 2003-2004 in his Harvard dorm.
+PHP code is executed on the server and returned to the browser as plain HTML. The PHP files usually contain text such as HTML, CSS, Javascript, and of course PHP code. All files contain the extension ".php." Fun Fact, Mark Zuckerberg used PHP when developing facebook back in 2003-2004 in his Harvard dorm.
 
 ```
 <!DOCTYPE html>
