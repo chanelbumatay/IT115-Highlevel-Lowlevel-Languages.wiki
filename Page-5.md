@@ -43,7 +43,7 @@ print("Hello World")
 High-level languages are written in a compiler, which then translates your code into machine code. Compilers today are very efficient and are able to hide all the "under the hood" coding that we no longer have to worry about. It is easy to see why we gravitate more towards high-level languages. Assembly language is still beneficial today for jobs like cybersecurity. If a hacker can attack a computer in its simplest form it can cause a lot of damage. It can also be beneficial to see how assembly code is written to gain a better understanding of how a compiler works and how computers run "under the hood". 
 <br/>
 
-Assembly language was the start to high-level languages which have allowed us to progress more efficiently. Assembly code can make programmers appreciate the high-level languages efficiency and understand programming even better. It's a good language to learn depending on what kind of job you are doing or if you're using C++. 
+Assembly language was the start to high-level languages which have allowed us to progress more efficiently. Assembly code can make programmers appreciate the high-level languages efficiency and understand programming even better. It's a good language to learn depending on what kind of job you are doing or if you're using C. 
 <br/>
 
 To start learning Assembly click here -> https://www.tutorialspoint.com/assembly_programming/assembly_basic_syntax.htm 
